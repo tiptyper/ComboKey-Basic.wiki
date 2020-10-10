@@ -29,7 +29,7 @@ During installation, the user will be asked to add ComboKey to the list of optio
 
 ## Language layouts
 
-Several languages are supported, optimized for each one based on frequency of letter use. It is possible to witch quickly between two languages (those shown besides the keypad). More languages can be added by just having a new JSON 'keymap' file in the layouts folder.
+Several languages are supported, optimized for each one based on frequency of letter use. It is possible to switch quickly between two languages (those shown besides the keypad). More languages can be added by just having a new JSON 'keymap' file in the layouts folder.
 
 
 ## Keypad Themes
