@@ -1,3 +1,4 @@
+Welcome to the ComboKey Basic wiki!
 
 # Status of the project
 
@@ -45,4 +46,4 @@ Directly available on the keyboard are available a number of functions like Sear
 ## Languages
 
 Language layouts are defind in JSON files in the layouts folder (see above). They are selected in Settings where two of the languages can be set as main and aux language. Available are now: Angika, Assamese, Awadhi, Bengali, Bhojpuri, Bihari, Bodo, CODING (quick access to frequent characters while programming), Danish, English, Esperanto, Estonian, Finnish, French, German, Greek, Gujarati, Hausa, Hawaiian, Hindi, Icelandic, Indonesian, Italian, Kannada, Konkani, Kurdish, Maithili, Malayalam, Marathi, Marwari, Nepali, Norwegian, Oriya, Pali, Polish, Portuguese, Punjabi, Rajasthani, Romanian, Russian, Sanskrit, Sindhi, Spanish, Swahili, Swedish, Tamil, Telugu, Tulu, Turkish and Ukrainian.
-Welcome to the ComboKey-Basic wiki!
+
