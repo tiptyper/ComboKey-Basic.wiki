@@ -40,7 +40,7 @@ Visual themes for the keyboard are defined by having dedicated zip files in the 
 
 ## Other functions
 
-Directly available on the keyboard are available a number of functions like Search the web, Translate the text being typed, Copy and paste, Voice input and output (speech-to-text). In the settings there are several options like: Tips for beginners showing hidden letters and symbols and where to show them, Word candidates on/off, How and when to use voice output, Sound and vibrator on/off, Text size for the Activity, How to highlight the pressed key, How to place the keypad on the screen and the size of it, Show the side panel on/off, Themes, Fonts, Automatic caps on/off, plus some more to experiment with.    
+Directly available on the keyboard are a number of functions like Search the web, Translate the text being typed, Copy and paste, Voice input and output (speech-to-text). In the settings there are several options like: Tips for beginners showing hidden letters and symbols and where to show them, Word candidates on/off, How and when to use voice output, Sound and vibrator on/off, Text size for the Activity, How to highlight the pressed key, How to place the keypad on the screen and the size of it, Show the side panel on/off, Themes, Fonts, Automatic caps on/off, plus some more to experiment with.    
 
 
 ## Languages
