@@ -15,7 +15,7 @@ ComboKey can convert speech to text, or text to speech. It is possible to talk a
 
 ## Word prediction
 
-Candidate words are added under user control: Save long, or any, words during typing by pressing the + sign on the text bar on top of the keypad when the word is shown on it. They will be proposed to you next time you start typing them if the feature has been activated in Settings. ComboKey uses the User Dictionary of the device. Passwords and strings including numbers cannot be saved. Note that for some languages there are shortcuts to common words available directly on the keypad.
+Candidate words are added under user control: Save long, or any, words during typing by pressing the + sign on the text bar on top of the keypad when the word is shown on it. They will be proposed to you next time you start typing them if the feature has been activated in Settings. If there is just one candidate available, the word will be shown in green color, if several, text is yellow and the candidates can be browsed by swiping left/right on the top bar or by tapping the yellow trellis sign at bottom of the side panel. Accept the word by tapping on it. ComboKey uses the User Dictionary of the device. Passwords and strings including numbers cannot be saved. Note that for some languages there are shortcuts to common words available directly on the keypad.
 
 
 ## Where to apply the keyboard
