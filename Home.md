@@ -6,7 +6,7 @@ The ComboKey keyboard is already fully functional but can be improved. Text can 
 
 ## How to type
 
-In case of 13 most frequent letters, just tap the letter, or in other cases use two simultanoeus taps using two hands or swipe a bit if you prefer using one hand.
+In case of 13 most frequent letters plus Space and Backspace, just tap a single key, and in other cases use two simultaneous taps using two hands or swipe a bit if you prefer using one hand. By default, tips of the hidden symbols are shown in small sized text on the keys.
 
 ## Voice typing
 
